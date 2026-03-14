@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/recibo-de-nomina",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a recibo-de-nomina",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/recibo-de-nomina.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://sitiosweb.info/recibo-de-nomina/"
+    },
+    "homepage": "https://sitiosweb.info/recibo-de-nomina/"
+}
